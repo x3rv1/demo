@@ -1,0 +1,14 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: centre;
+    align-items: centre;
+    background-color: silver;
+}
+.content{
+    text-align: centre;
+    padding: 100px;
+    border-radius: 10px;
+}
